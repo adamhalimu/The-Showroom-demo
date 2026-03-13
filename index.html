@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Showroom Abuja | Luxury Furniture in Nigeria</title>
+<meta name="description" content="Shop luxury sofas, beds, and designer furniture at The Showroom Abuja. Elegant home décor, free delivery across Nigeria, and easy returns.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#e67e22;
+      --gold:#f1c40f;
+      --bg:#f8f8f8;
+      --max-width:1200px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Arial, sans-serif;margin:0;background:var(--bg);color:#222}
+    .container{max-width:var(--max-width);margin:0 auto;padding:0 16px}
+
+    header{
+      background:#111;color:#fff;text-align:center;padding:36px 16px;
+      font-family:'Playfair Display', serif;
+    }
+    header h1{margin:0;font-size:clamp(24px,5vw,40px);line-height:1.05}
+    header p{margin:8px 0 16px;font-size:clamp(14px,2.5vw,18px)}
+    .cta-btn{background:var(--accent);color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600}
+
+    .slider-wrap{background:#fff;padding:0;margin-top:-24px;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+    .slider{overflow:hidden;position:relative;border-radius:6px}
+    .slides{display:flex;transition:transform .6s ease-in-out}
+    .slide{flex:0 0 100%;display:block}
+   
+    .slide img{
+      width:100%;
+      height:360px;   
+      object-fit:cover; 
+      display:block;
+    }
+
+   
+    .section{padding:28px 0;text-align:center}
+    .products{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));align-items:start}
+    .product{background:#fff;padding:14px;border-radius:6px;border:1px solid #e6e6e6;text-align:left}
+    .product img{width:100%;height:160px;object-fit:cover;border-radius:4px}
+    .product h3{margin:10px 0 6px;font-size:16px}
+    .product p{margin:0 0 8px;color:#555;font-size:14px}
+
+   
+    .stars{font-size:1rem;color:#ccc}
+    .stars .filled{color:var(--gold)}
+
+    .newsletter{background:#fff;padding:22px;border-radius:6px;margin:18px 0}
+    .newsletter input{padding:10px;border:1px solid #ddd;border-radius:4px;width:60%;max-width:320px;margin-right:8px}
+    .newsletter button{padding:10px 14px;background:#111;color:#fff;border:none;border-radius:4px}
+
+    footer{padding:18px 0;text-align:center;color:#fff;background:#111;margin-top:18px}
+
+   
+    @media(max-width:900px){
+      .slide img{height:300px}
+      .product img{height:140px}
+    }
+    @media(max-width:600px){
+      .slide img{height:220px}       
+      .product img{height:120px}
+      .newsletter input{width:100%;max-width:none;margin-bottom:8px}
+      .newsletter button{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <header>
+  <div class="container">
+    <h1>The Showroom Abuja – Luxury Furniture & Elegant Home Décor</h1>
+    <p>Discover premium sofas, beds, and modern décor in Nigeria’s leading showroom.</p>
+    <a class="cta-btn" href="#">Book a Visit</a>
+  </div>
+</header>
+
+  <div class="container">
+   
+    <div class="slider-wrap">
+      <div class="slider" aria-hidden="false">
+        <div class="slides" id="slides">
+          <div class="slide"><img src="diningtable.jpg" alt="Elegant Living Room Set"></div>
+          <div class="slide"><img src="yellochair.jpg" alt="Modern Dining Collection"></div>
+          <div class="slide"><img src="woodfurniture.jpg" alt="Luxury Bedroom Design"></div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section">
+       <h2>Featured Luxury Sofas, Beds & Modern Furniture in Nigeria</h2>
+  <div class="products" aria-live="polite">
+        <div class="product">
+          <img src="showroomsofa.jpg" alt="Luxury Sofa">
+          <h3>Luxury Sofa</h3>
+          <p>Elegant design, premium materials, built for comfort.</p>
+          <p class="stars"><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span> (12 reviews)</p>
+        </div>
+        <div class="product">
+          <img src="shwdiningtable.jpg" alt="Dining Set">
+          <h3>Modern Dining Set</h3>
+          <p>Perfect for family gatherings and stylish entertaining.</p>
+          <p class="stars"><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span>★</span> (8 reviews)</p>
+        </div>
+        <div class="product">
+          <img src="showroomsofa2.jpg" alt="Luxury Bed">
+          <h3>Luxury Bed</h3>
+          <p>Crafted for restful nights and timeless style.</p>
+          <p class="stars"><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span> (15 reviews)</p>
+        </div>
+        <div class="product">
+          <img src="yellochair.jpg" alt="Designer Chair">
+          <h3>Designer Chair</h3>
+          <p>Minimalist design with maximum comfort.</p>
+          <p class="stars"><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span>★</span> (10 reviews)</p>
+        </div>
+        <div class="product">
+          <img src="woodfurniture.jpg" alt="Coffee Table">
+          <h3>Coffee Table</h3>
+          <p>Modern centerpiece for your living room.</p>
+          <p class="stars"><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span> (9 reviews)</p>
+        </div>
+        <div class="product">
+          <img src="showroomsofa2.jpg" alt="Wardrobe">
+          <h3>Wardrobe</h3>
+          <p>Spacious storage with elegant finish.</p>
+          <p class="stars"><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span>★</span> (7 reviews)</p>
+        </div>
+        <div class="product">
+          <img src="Designer Bed.jpg" alt="Bed">
+          <h3>Designer Bed</h3>
+          <p>Spacious storage with elegant finish.</p>
+          <p class="stars"><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span>★</span> (7 reviews)</p>
+        </div>
+        <div class="product">
+          <img src="classy-wardrobe.jpg" alt="Wardrobe">
+          <h3>Wardrobe</h3>
+          <p>Spacious storage with elegant finish.</p>
+          <p class="stars"><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span>★</span> (7 reviews)</p>
+        </div>
+      </div>
+    </section>
+
+   <section class="newsletter">
+  <div style="text-align:center">
+    <h2>Subscribe for 10% Off Luxury Furniture in Abuja</h2>
+    <p>Sign up today and enjoy <strong>exclusive discounts</strong> plus free delivery on your first order.</p>
+    <div style="display:flex;justify-content:center;flex-wrap:wrap">
+      <input type="email" placeholder="Enter your email" aria-label="Email address">
+      <button>Subscribe</button>
+    </div>
+  </div>
+</section>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p style="margin:0;color:#fff">Free Delivery | Easy Returns | 24/7 Customer Support</p>
+      <p style="margin:6px 0 0;color:#fff">&copy; 2026 The Showroom</p>
+    </div>
+  </footer>
+
+  <script>
+   
+    (function(){
+      const slidesEl = document.getElementById('slides');
+      const total = slidesEl.children.length;
+      let index = 0;
+      function goTo(i){
+        index = (i + total) % total;
+        slidesEl.style.transform = `translateX(-${index * 100}%)`;
+      }
+      
+      let timer = setInterval(()=> goTo(index + 1), 4000);
+
+      const sliderWrap = slidesEl.parentElement;
+      sliderWrap.addEventListener('mouseenter', ()=> clearInterval(timer));
+      sliderWrap.addEventListener('mouseleave', ()=> timer = setInterval(()=> goTo(index + 1), 4000));
+    })();
+  </script>
+</body>
+</html>
